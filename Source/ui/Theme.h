@@ -7,19 +7,23 @@ namespace ui
 {
 namespace col
 {
-    const juce::Colour bg      { 0xff0f1216 };
-    const juce::Colour panel   { 0xff161a21 };
-    const juce::Colour panelHi { 0xff1d222b };
-    const juce::Colour line    { 0xff262c36 };
-    const juce::Colour text    { 0xffc8d0da };
-    const juce::Colour dim     { 0xff6d7685 };
-    const juce::Colour bright  { 0xfff1f3f6 };
-    const juce::Colour accent  { 0xff8f7bff };   // per-plug-in identity colour (Aae3: violet)
-    const juce::Colour accent2 { 0xffff8a4a };
-    const juce::Colour warn    { 0xffff4a4a };
+    // "Deep space": near-black, hairline panels, one lime accent, glow only where it matters
+    const juce::Colour bg      { 0xff07080a };
+    const juce::Colour panel   { 0xff0c0d10 };
+    const juce::Colour panelHi { 0xff14161a };
+    const juce::Colour line    { 0xff2a2c31 };
+    const juce::Colour text    { 0xffc9ced6 };
+    const juce::Colour dim     { 0xff6c727d };
+    const juce::Colour bright  { 0xfff2f4f7 };
+    const juce::Colour accent  { 0xffd4ff3a };   // lime
+    const juce::Colour accent2 { 0xffb388ff };   // purple end of the export gradient
+    const juce::Colour pink    { 0xffff4d6d };   // pink start of the export gradient
+    const juce::Colour warn    { 0xffff5a5a };
 }
 
-juce::Font font (float height, bool bold = false);
+juce::Font font (float height, bool bold = false);      // Barlow (thin body text)
+juce::Font condensed (float height, bool bold = false); // Barlow Condensed (labels, numbers)
+juce::Font mono (float height);                         // DM Mono (values)
 
 // colour per drum type (engine::DrumType order)
 juce::Colour typeColour (int type);

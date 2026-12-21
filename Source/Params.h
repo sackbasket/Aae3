@@ -96,6 +96,9 @@ inline const std::vector<FloatSpec>& globalFloatSpecs()
         { "acc2",      "Accent 1/4",  -100, 100,  0,     0,    "",   0, true },
         { "acc3",      "Accent 3/16", -100, 100,  0,     0,    "",   0, true },
         { "acc4",      "Accent 1/8",  -100, 100,  0,     0,    "",   0, true },
+        { "morph_a",   "Morph A",       0, 100,   100,   0,    "%",  0, false },
+        { "morph_b",   "Morph B",       0, 100,   0,     0,    "%",  0, false },
+        { "morph_c",   "Morph C",       0, 100,   0,     0,    "%",  0, false },
     };
     return s;
 }

@@ -44,13 +44,18 @@ juce_add_plugin(${PLUGIN_NAME}
     COPY_PLUGIN_AFTER_BUILD FALSE
     VST3_CATEGORIES ${PLUGIN_CATEGORY})
 
+# thin Barlow / Barlow Condensed / DM Mono (SIL Open Font Licence, see Resources/Fonts/OFL-*.txt)
+file(GLOB FONT_FILES CONFIGURE_DEPENDS Resources/Fonts/*.ttf)
+juce_add_binary_data(${PLUGIN_NAME}Fonts SOURCES ${FONT_FILES})
+set_target_properties(${PLUGIN_NAME}Fonts PROPERTIES POSITION_INDEPENDENT_CODE ON)
+
 file(GLOB PLUGIN_SOURCES CONFIGURE_DEPENDS Source/*.cpp Source/ui/*.cpp)
 target_sources(${PLUGIN_NAME} PRIVATE ${PLUGIN_SOURCES})
 target_compile_definitions(${PLUGIN_NAME} PUBLIC
     JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0 JUCE_DISPLAY_SPLASH_SCREEN=0
     PLUGIN_DISPLAY_NAME="${PLUGIN_DISPLAY}" PLUGIN_TAGLINE="${PLUGIN_TAGLINE}")
 target_link_libraries(${PLUGIN_NAME}
-    PRIVATE plugin_engine juce::juce_audio_utils juce::juce_dsp
+    PRIVATE plugin_engine ${PLUGIN_NAME}Fonts juce::juce_audio_utils juce::juce_dsp
     PUBLIC juce::juce_recommended_config_flags juce::juce_recommended_lto_flags juce::juce_recommended_warning_flags)
 
 # Factory library (samples + map + beat presets) goes inside the bundle: Aae3.vst3/Contents/Resources/

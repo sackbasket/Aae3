@@ -18,7 +18,7 @@ int main (int argc, char** argv)
         a.loadPreset (2);
         a.setParam ("s3_pitch", -5.0f);
         a.editSeq ([] (engine::SeqData& d) { d.pat[1][6][3] = { 0.42f, 3 }; d.lane[6].nudge = -0.25f; d.lane[6].individualGroove = true; d.lane[6].grooveType = 7; });
-        a.sampleLock[4] = true;
+        a.setLaneLock (4, true);
         juce::MemoryBlock mb; a.getStateInformation (mb);
         PluginProcessor b;
         b.setStateInformation (mb.getData(), (int) mb.getSize());
@@ -29,7 +29,7 @@ int main (int argc, char** argv)
         check (std::abs (st.vel - 0.42f) < 0.01f && st.roll == 3, "step velocity + roll restored");
         check (std::abs (b.getSeq().lane[6].nudge + 0.25f) < 0.001f && b.getSeq().lane[6].individualGroove && b.getSeq().lane[6].grooveType == 7, "lane settings restored");
         check (std::abs (b.value ("s3_pitch") + 5.0f) < 0.01f, "parameters restored");
-        check (b.sampleLock[4], "locks restored");
+        check (b.laneLocked (4), "locks restored");
         check (b.presetName == a.presetName, "preset name restored");
         // MIDI note in -> slot plays
         b.setPlayConfigDetails (0, 2, 48000.0, 512); b.prepareToPlay (48000.0, 512);
@@ -58,10 +58,39 @@ int main (int argc, char** argv)
     auto* pe = dynamic_cast<PluginEditor*> (ed.get());
     juce::AudioBuffer<float> buf (18, 512); juce::MidiBuffer midi;
     const juce::String base (argc > 1 ? argv[1] : "/tmp/snapshot.png");
-    const char* suffix[] = { "", "-edit", "-playground" };
-    for (int page = 0; page < 3; ++page)
+    // a test recording for the Beatbox / Slice tabs: kick, hat, snare, hat ... as clicks of different colour
+    juce::File rec = juce::File::getSpecialLocation (juce::File::tempDirectory).getChildFile ("aae3_snapshot_loop.wav");
     {
-        if (pe) pe->showPage (page);
+        const double sr = 44100; juce::AudioBuffer<float> b (1, (int) (sr * 2)); b.clear();
+        const double hits[] = { 0.0, 0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75 };
+        for (int h = 0; h < 8; ++h)
+            for (int i = 0; i < 6000; ++i)
+            {
+                const int p = (int) (hits[h] * sr) + i;
+                float v = h % 4 == 0 ? std::sin (i * (0.06f - i * 0.000006f)) * std::exp (-i * 0.0009f)
+                        : h % 4 == 2 ? ((float) ((i * 7919) % 200) / 100.0f - 1.0f) * std::exp (-i * 0.0012f) * 0.7f
+                                     : ((float) ((i * 104729) % 100) / 50.0f - 1.0f) * std::exp (-i * 0.006f) * 0.5f;
+                b.setSample (0, p, b.getSample (0, p) + v * 0.8f);
+            }
+        rec.deleteFile(); juce::WavAudioFormat w; std::unique_ptr<juce::OutputStream> os (new juce::FileOutputStream (rec));
+        if (auto* wr = w.createWriterFor (os.get(), sr, 1, 16, {}, 0)) { os.release(); std::unique_ptr<juce::AudioFormatWriter> u (wr); u->writeFromAudioSampleBuffer (b, 0, b.getNumSamples()); }
+    }
+    const char* names[] = { "", "-region", "-beatbox", "-morph", "-slice", "-edit" };
+    for (int shot = 0; shot < 6; ++shot)
+    {
+        if (pe)
+        {
+            if (shot == 1)
+            {   // a region around the lane's sound
+                proc.selectedSlot = 3; const int cur = proc.getSlotSample (3);
+                auto sim = proc.library->similar (cur, engine::Filter(), 14);
+                proc.setRegion (3, sim, 1); pe->showTab (0);
+            }
+            if (shot == 2) { pe->context().loadRecordingFile (rec, false); }
+            if (shot == 3) { proc.selectedSlot = 0; pe->showTab (2); pe->context().onMapSteer ({ 0.5f, 0.5f }); }
+            if (shot == 4) { pe->context().loadRecordingFile (rec, true); }
+            if (shot == 5) { pe->showTab (0); pe->showSoundEditor (true); }
+        }
         for (int b = 0; b < 140; ++b)
         {
             buf.clear();
@@ -69,7 +98,7 @@ int main (int argc, char** argv)
             if (pe) pe->tick();
         }
         auto img = ed->createComponentSnapshot (ed->getLocalBounds(), true, 1.0f);
-        juce::File out (base.replace (".png", juce::String (suffix[page]) + ".png"));
+        juce::File out (base.replace (".png", juce::String (names[shot]) + ".png"));
         out.deleteFile();
         juce::FileOutputStream os (out);
         juce::PNGImageFormat().writeImageToStream (img, os);

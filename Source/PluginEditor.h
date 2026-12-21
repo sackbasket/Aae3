@@ -1,16 +1,16 @@
 #pragma once
 #include "PluginProcessor.h"
 #include "ui/Theme.h"
-#include "ui/SeqPanel.h"
-#include "ui/SpacePage.h"
+#include "ui/DeepMap.h"
+#include "ui/Deck.h"
+#include "ui/Cards.h"
 #include "ui/EditPage.h"
-#include "ui/PlaygroundPage.h"
 
 // Small label you drag out of the plug-in to drop the beat (MIDI or audio) into Ableton.
 class DragOut : public juce::Component, public juce::SettableTooltipClient
 {
 public:
-    DragOut (juce::String t, std::function<juce::File()> make) : text (std::move (t)), maker (std::move (make)) {}
+    DragOut (juce::String t, std::function<juce::File()> make, bool gradientStyle = false) : text (std::move (t)), maker (std::move (make)), gradient (gradientStyle) {}
     void paint (juce::Graphics&) override;
     void mouseDrag (const juce::MouseEvent&) override;
     void mouseUp (const juce::MouseEvent&) override { started = false; }
@@ -19,7 +19,18 @@ public:
 private:
     juce::String text;
     std::function<juce::File()> maker;
-    bool started = false;
+    bool gradient = false, started = false;
+};
+
+// Logo, tempo and HOST SYNC badge; the buttons sit on top of it.
+class TopBar : public juce::Component
+{
+public:
+    explicit TopBar (PluginProcessor& p) : proc (p) { setInterceptsMouseClicks (false, false); }
+    void paint (juce::Graphics&) override;
+    juce::Rectangle<int> bpmArea;
+private:
+    PluginProcessor& proc;
 };
 
 class PluginEditor : public juce::AudioProcessorEditor, public juce::DragAndDropContainer, private juce::Timer
@@ -31,33 +42,38 @@ public:
     void resized() override;
     bool keyPressed (const juce::KeyPress&) override;
     void tick() { timerCallback(); }   // used by Tests/Snapshot.cpp
-    void showPage (int);
+    void showTab (int t) { ctx.showTab (t); }
+    void showSoundEditor (bool on);
+    ContextCard& context() { return ctx; }
+    DeepMap& mapView() { return map; }
 
-    static constexpr int baseW = 1240, baseH = 820;
+    static constexpr int baseW = 1200, baseH = 760;
 
 private:
     void timerCallback() override;
     void applyScale (float);
     void refreshAll();
+    void onTabChanged (int tab);
 
     PluginProcessor& proc;
     ui::LookAndFeel lnf;
     juce::Component content;
-    SeqPanel seq;
-    SpacePage space;
+    DeepMap map;
+    TopBar bar;
+    Deck deck;
+    SelectedCard selected;
+    ContextCard ctx;
     EditPage edit;
-    PlaygroundPage playground;
-    ui::Chip presetPrev { "<" }, presetNext { ">" }, presetName { "" }, dice { "Dice" };
-    ui::Chip play { "Play", juce::Colour (0xff3fe0b5) }, patA { "A" }, patB { "B" };
-    juce::ComboBox chain;
-    ui::Chip tabSpace { "Space" }, tabEdit { "Edit" }, tabPlay { "Playground", juce::Colour (0xffff7ad9) };
-    ui::Chip menuBtn { "..." };
+    ui::Chip kitPrev { "<" }, kitNext { ">" }, kitName { "" }, folders { "Folders" }, dice { "Dice" }, zoomIn { "+" }, zoomOut { "-" }, fitBtn { "Fit" }, closeEdit { "Close sound editor", ui::col::accent }, menuBtn { "..." };
+    std::vector<std::unique_ptr<ui::Chip>> typeDots;
+    juce::TextEditor search;
     DragOut midiOut, wavOut;
-    std::unique_ptr<juce::AudioProcessorValueTreeState::ButtonAttachment> playAtt;
-    std::unique_ptr<juce::AudioProcessorValueTreeState::ComboBoxAttachment> chainAtt;
     juce::TooltipWindow tooltips { this, 700 };
+    std::unique_ptr<juce::FileChooser> chooser;
     int seenModel = -1, seenLib = -1;
-    juce::Rectangle<int> header;
+    bool editorOpen = false;
+    double lastBpmShown = 0; bool lastSync = false;
+    juce::Rectangle<int> topBar { 0, 0, baseW, 44 };
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (PluginEditor)
 };

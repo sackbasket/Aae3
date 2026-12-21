@@ -308,6 +308,8 @@ void EditPage::resized()
 
 void EditPage::paint (juce::Graphics& g)
 {
+    g.fillAll (ui::col::bg);
+    g.setColour (ui::col::line); g.drawHorizontalLine (getHeight() - 1, 0.0f, (float) getWidth());
     g.setColour (ui::col::panel);
     g.fillRoundedRectangle (left.toFloat(), 6.0f);
     g.fillRoundedRectangle (right.toFloat(), 6.0f);

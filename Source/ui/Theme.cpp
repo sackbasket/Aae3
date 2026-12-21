@@ -1,12 +1,39 @@
 #include "Theme.h"
+#include "BinaryData.h"
 
 namespace ui
 {
-juce::Font font (float h, bool bold) { return juce::Font (juce::FontOptions (h, bold ? juce::Font::bold : juce::Font::plain)); }
+static juce::Typeface::Ptr face (const char* data, int size)
+{
+    return juce::Typeface::createSystemTypefaceFor (data, (size_t) size);
+}
+static juce::Font make (juce::Typeface::Ptr t, float h, bool fallbackBold)
+{
+    if (t == nullptr) return juce::Font (juce::FontOptions (h, fallbackBold ? juce::Font::bold : juce::Font::plain));
+    return juce::Font (juce::FontOptions (t).withHeight (h));
+}
+juce::Font font (float h, bool bold)
+{
+    static auto reg = face (BinaryData::BarlowRegular_ttf, BinaryData::BarlowRegular_ttfSize);
+    static auto med = face (BinaryData::BarlowMedium_ttf, BinaryData::BarlowMedium_ttfSize);
+    return make (bold ? med : reg, h, bold);
+}
+juce::Font condensed (float h, bool bold)
+{
+    static auto lt = face (BinaryData::BarlowCondensedLight_ttf, BinaryData::BarlowCondensedLight_ttfSize);
+    static auto med = face (BinaryData::BarlowCondensedMedium_ttf, BinaryData::BarlowCondensedMedium_ttfSize);
+    return make (bold ? med : lt, h, bold);
+}
+juce::Font mono (float h)
+{
+    static auto m = face (BinaryData::DMMonoRegular_ttf, BinaryData::DMMonoRegular_ttfSize);
+    return make (m, h, false);
+}
 
 juce::Colour typeColour (int t)
 {
-    static const juce::uint32 c[] = { 0xffff5a5f, 0xff4ea8ff, 0xffffb347, 0xfff4e04d, 0xffb8f04d, 0xffff7ad9, 0xff3fe0b5, 0xffb38cff, 0xff9aa3ad };
+    // kick, snare, clap, hat, open hat, tom, perc, cymbal, fx
+    static const juce::uint32 c[] = { 0xffff5a5a, 0xff4da3ff, 0xffb58cff, 0xffffd23f, 0xffff9a3d, 0xff35d6a0, 0xffff6fc8, 0xff6fe3f5, 0xff9aa3ad };
     return juce::Colour (c[juce::jlimit (0, 8, t)]);
 }
 
@@ -16,9 +43,9 @@ void Chip::paintButton (juce::Graphics& g, bool hl, bool down)
     const bool on = getToggleState();
     g.setColour (on ? onColour.withAlpha (0.25f) : (hl ? col::line : col::panelHi));
     if (down) g.setColour (onColour.withAlpha (0.4f));
-    g.fillRoundedRectangle (r, 4.0f);
+    g.fillRoundedRectangle (r, 2.0f);
     g.setColour (on ? onColour : col::line.brighter (0.25f));
-    g.drawRoundedRectangle (r, 4.0f, 1.0f);
+    g.drawRoundedRectangle (r, 2.0f, 1.0f);
     const auto tc = ! isEnabled() ? col::dim.darker (0.5f) : (on ? onColour.brighter (0.4f) : col::text);
     g.setColour (tc);
     if (drawLock)
@@ -40,7 +67,7 @@ void MiniSlider::paint (juce::Graphics& g)
 {
     auto r = getLocalBounds().toFloat().reduced (0.5f);
     g.setColour (col::panelHi);
-    g.fillRoundedRectangle (r, 3.0f);
+    g.fillRoundedRectangle (r, 2.0f);
     const float pos = (float) valueToProportionOfLength (getValue());
     const auto c = findColour (juce::Slider::trackColourId);
     g.setColour (c.withAlpha (isEnabled() ? 0.75f : 0.25f));
@@ -53,7 +80,7 @@ void MiniSlider::paint (juce::Graphics& g)
     }
     else g.fillRoundedRectangle (r.withWidth (std::max (2.0f, r.getWidth() * pos)), 3.0f);
     g.setColour (col::line.brighter (0.2f));
-    g.drawRoundedRectangle (r, 3.0f, 1.0f);
+    g.drawRoundedRectangle (r, 2.0f, 1.0f);
     if (label.isNotEmpty())
     {
         g.setColour (col::bright.withAlpha (0.85f));
@@ -133,9 +160,9 @@ void LookAndFeel::drawToggleButton (juce::Graphics& g, juce::ToggleButton& b, bo
     const bool on = b.getToggleState();
     const auto onCol = b.findColour (juce::ToggleButton::tickColourId);
     g.setColour (on ? onCol.withAlpha (0.22f) : (hl ? col::line : col::panelHi));
-    g.fillRoundedRectangle (r, 5.0f);
+    g.fillRoundedRectangle (r, 2.0f);
     g.setColour (on ? onCol : col::line.brighter (0.2f));
-    g.drawRoundedRectangle (r, 5.0f, 1.0f);
+    g.drawRoundedRectangle (r, 2.0f, 1.0f);
     g.setColour (on ? onCol.brighter (0.3f) : col::text);
     g.setFont (font (12.5f, true));
     g.drawText (b.getButtonText().toUpperCase(), r, juce::Justification::centred);
@@ -147,18 +174,18 @@ void LookAndFeel::drawButtonBackground (juce::Graphics& g, juce::Button& b, cons
     auto c = base;
     if (down) c = c.brighter (0.15f); else if (hl) c = c.brighter (0.07f);
     g.setColour (c);
-    g.fillRoundedRectangle (r, 5.0f);
+    g.fillRoundedRectangle (r, 2.0f);
     g.setColour (col::line.brighter (0.2f));
-    g.drawRoundedRectangle (r, 5.0f, 1.0f);
+    g.drawRoundedRectangle (r, 2.0f, 1.0f);
 }
 
 void LookAndFeel::drawComboBox (juce::Graphics& g, int w, int h, bool, int, int, int, int, juce::ComboBox&)
 {
     auto r = juce::Rectangle<float> (0, 0, (float) w, (float) h).reduced (1.0f);
     g.setColour (col::panelHi);
-    g.fillRoundedRectangle (r, 5.0f);
+    g.fillRoundedRectangle (r, 2.0f);
     g.setColour (col::line.brighter (0.2f));
-    g.drawRoundedRectangle (r, 5.0f, 1.0f);
+    g.drawRoundedRectangle (r, 2.0f, 1.0f);
     juce::Path p;
     const float ax = (float) w - 14.0f, ay = (float) h * 0.5f;
     p.addTriangle (ax - 4, ay - 2, ax + 4, ay - 2, ax, ay + 3);

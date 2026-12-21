@@ -16,7 +16,7 @@ struct Preset
     juce::NamedValueSet params;
 };
 
-class PluginProcessor : public juce::AudioProcessor
+class PluginProcessor : public juce::AudioProcessor, private juce::Timer
 {
 public:
     PluginProcessor();
@@ -114,8 +114,11 @@ public:
     int selectedSlot = 0;
     int page = 0;
     double lastBpm = 120.0;
+    std::atomic<bool> hostSync { false };   // the host gave us a tempo
+    void morphFromParams();                 // follows the morph_a/b/c parameters (automation) on the message thread
 
 private:
+    void timerCallback() override { morphFromParams(); }
     static juce::AudioProcessorValueTreeState::ParameterLayout createLayout();
     static BusesProperties makeBuses();
     void loadPresets();

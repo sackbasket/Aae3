@@ -68,6 +68,7 @@ PluginProcessor::PluginProcessor()
         for (size_t k = 0; k < slotBoolSpecs().size(); ++k) pc[(size_t) s].b[k] = apvts.getRawParameterValue (slotId (s, slotBoolSpecs()[k].id));
     }
     blockEvents.reserve (256);
+    startTimer (60);
     loadPresets();
     if (! presets.empty()) loadPreset (0);
 }
@@ -157,7 +158,7 @@ void PluginProcessor::processBlock (juce::AudioBuffer<float>& buffer, juce::Midi
         if (auto pos = ph->getPosition())
         {
             t.hostPlaying = pos->getIsPlaying();
-            if (auto b = pos->getBpm()) t.bpm = *b;
+            if (auto b = pos->getBpm()) { t.bpm = *b; hostSync.store (true); }
             if (auto q = pos->getPpqPosition()) t.ppq = *q; else t.hostPlaying = false;
         }
     lastBpm = t.bpm;
@@ -666,6 +667,18 @@ void PluginProcessor::setMorph (int s, const std::array<juce::String, 3>& ids, c
     morphState[(size_t) s] = { ids, w, mode, true };
     engine.setSlotSample (s, baked);
     ++modelVersion;
+}
+
+void PluginProcessor::morphFromParams()
+{
+    const std::array<float, 3> w { value ("morph_a") / 100.0f, value ("morph_b") / 100.0f, value ("morph_c") / 100.0f };
+    for (int s = 0; s < numSlots; ++s)
+    {
+        auto& m = morphState[(size_t) s];
+        if (! m.on) continue;
+        if (std::abs (m.w[0] - w[0]) + std::abs (m.w[1] - w[1]) + std::abs (m.w[2] - w[2]) < 0.004f) continue;
+        setMorph (s, m.id, w, m.mode);
+    }
 }
 
 void PluginProcessor::clearMorph (int s)
