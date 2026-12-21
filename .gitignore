@@ -1,0 +1,6 @@
+build/
+*.pkg
+snapshot.png
+build-config.log
+.DS_Store
+build-config.log

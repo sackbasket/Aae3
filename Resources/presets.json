@@ -1,0 +1,1698 @@
+{
+ "presets": [
+  {
+   "name": "Floor Filler",
+   "bpm": 124,
+   "groove": "Swing 16",
+   "grooveAmount": 0.25,
+   "accent": [
+    0.2,
+    0,
+    0,
+    0.3
+   ],
+   "kit": [
+    "sonicpi_bd_sone",
+    "aae3_snare_syn20",
+    "sonicpi_perc_snap",
+    "sonicpi_tbd_perc_hat",
+    "sonicpi_drum_cymbal_open",
+    "lmms_wood01",
+    "sonicpi_drum_tom_hi_hard",
+    "sonicpi_glitch_perc4"
+   ],
+   "lanes": [
+    {
+     "A": "X...X...X...X...",
+     "B": "X...X...X...X.o."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..g"
+    },
+    {
+     "A": "x.g.x.g.x.g.x.g.",
+     "B": "x.g.x.g.x.gxx.g."
+    },
+    {
+     "A": "..x...x...x...x.",
+     "B": "..x...x...x...x."
+    },
+    {
+     "A": "...o......o..o..",
+     "B": "...o..o...o..o.."
+    },
+    {
+     "A": "......g.......g.",
+     "B": "......g...g...g."
+    },
+    {
+     "A": "................",
+     "B": "X..............."
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Deep Shuffle",
+   "bpm": 120,
+   "groove": "Shuffle",
+   "grooveAmount": 0.45,
+   "accent": [
+    0,
+    0.3,
+    0,
+    0
+   ],
+   "kit": [
+    "sonicpi_drum_bass_soft",
+    "sonicpi_sn_zome",
+    "sonicpi_perc_snap",
+    "lmms_hihat_closed03",
+    "sonicpi_drum_cymbal_open",
+    "sonicpi_elec_twip",
+    "sonicpi_tabla_tun1",
+    "lmms_zap01"
+   ],
+   "lanes": [
+    {
+     "A": "X...X...X...X...",
+     "B": "X...X...X...X..."
+    },
+    {
+     "A": "....g.......g...",
+     "B": "....g.......g.g."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..."
+    },
+    {
+     "A": "g.x.g.x.g.x.g.x.",
+     "B": "gxx.g.x.gxx.g.x."
+    },
+    {
+     "A": "..o.......o.....",
+     "B": "..o.......o...o."
+    },
+    {
+     "A": "o..o..o.......o.",
+     "B": "o..o..o...o...o."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Trap Lord",
+   "bpm": 140,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0,
+    0,
+    0,
+    0.2
+   ],
+   "kit": [
+    "808emu_emu_kick_long",
+    "808emu_emu_snare_1",
+    "808emu_emu_clap",
+    "808emu_emu_hat_closed",
+    "808emu_emu_hat_open",
+    "808emu_emu_clave",
+    "808emu_emu_shaker",
+    "aae3_fx_syn10"
+   ],
+   "lanes": [
+    {
+     "A": "X......x..X.....",
+     "B": "X......x..X..x.."
+    },
+    {
+     "A": "........X.......",
+     "B": "........X......."
+    },
+    {
+     "A": "........X.......",
+     "B": "........X......."
+    },
+    {
+     "A": "x.x.x.x.x.x.3.x.",
+     "B": "x.x.x.4.x.x.x.3."
+    },
+    {
+     "A": "................",
+     "B": "..............o."
+    },
+    {
+     "A": "...........o....",
+     "B": "...o.......o...."
+    },
+    {
+     "A": "................",
+     "B": "............x.x."
+    },
+    {
+     "A": "X...............",
+     "B": "................"
+    }
+   ],
+   "params": {
+    "s1_decay": 1600,
+    "s1_pitch": -2
+   }
+  },
+  {
+   "name": "Night Drill",
+   "bpm": 142,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "aae3_kick_syn03",
+    "aae3_snare_syn09",
+    "808emu_emu_clap",
+    "aae3_hat_syn07",
+    "808emu_emu_hat_open",
+    "808emu_emu_cowbell",
+    "808emu_emu_tom_low",
+    "808emu_emu_cymbal"
+   ],
+   "lanes": [
+    {
+     "A": "X.....x...X..x..",
+     "B": "X.....x.....X..."
+    },
+    {
+     "A": "......X.......X.",
+     "B": "......X....g..X."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x..x..x.x..x..x.",
+     "B": "x..x..x.x..3..x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "..o.......o.....",
+     "B": "..o....o..o....."
+    },
+    {
+     "A": "........x.......",
+     "B": "........x...x..."
+    },
+    {
+     "A": "................",
+     "B": "X..............."
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Boom Bap Classic",
+   "bpm": 90,
+   "groove": "Swing 16",
+   "grooveAmount": 0.55,
+   "accent": [
+    0.2,
+    0.1,
+    0,
+    0
+   ],
+   "kit": [
+    "rockkit_kick_med",
+    "rockkit_snarerimshot_med",
+    "rockkit_handclap",
+    "sonicpi_hat_zan",
+    "rockkit_hatopen_med",
+    "rockkit_sidestick_med",
+    "rockkit_tom2_med",
+    "sonicpi_drum_splash_hard"
+   ],
+   "lanes": [
+    {
+     "A": "X......x..X.....",
+     "B": "X......x..X..x.."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..g"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.x.x.x.x.x.x.x.",
+     "B": "x.x.x.x.x.x.x.xx"
+    },
+    {
+     "A": "................",
+     "B": "..............o."
+    },
+    {
+     "A": "..........g.....",
+     "B": "......g...g....."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Dusty Loop",
+   "bpm": 86,
+   "groove": "Lazy",
+   "grooveAmount": 0.7,
+   "accent": [
+    0,
+    0.2,
+    0,
+    -0.1
+   ],
+   "kit": [
+    "sonicpi_bd_fat",
+    "lmms_snare_electro01",
+    "sonicpi_perc_snap2",
+    "sonicpi_hat_cats",
+    "sonicpi_drum_cymbal_open",
+    "sonicpi_perc_door",
+    "aae3_perc_syn08",
+    "sonicpi_misc_cineboom"
+   ],
+   "lanes": [
+    {
+     "A": "X.....x...x.....",
+     "B": "X.....x...x...x."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X..g....X..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.xgx.xgx.xgx.xg",
+     "B": "x.xgx.xgx.xgx.x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "...g.......g....",
+     "B": "...g...g...g...."
+    },
+    {
+     "A": "................",
+     "B": ".............o.."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {
+    "crunch": 18,
+    "crunch_type": 1,
+    "lp": 9000
+   }
+  },
+  {
+   "name": "Lazy Sunday",
+   "bpm": 82,
+   "groove": "Swing 8",
+   "grooveAmount": 0.5,
+   "accent": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "rockkit_kick_med",
+    "rockkit_snarerimshot_med",
+    "sonicpi_perc_snap2",
+    "rockkit_hatpedal_hardest",
+    "rockkit_hatsemiopen_med",
+    "sonicpi_tabla_ghe4",
+    "rockkit_tomfloor_hardest",
+    "rockkit_ride_med"
+   ],
+   "lanes": [
+    {
+     "A": "X.......x.X.....",
+     "B": "X.......x.X...x."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X.g."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.o.x.o.x.o.x.o.",
+     "B": "x.o.x.o.x.o.xxo."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "..g.......g.....",
+     "B": "..g...g...g....."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Rock Steady",
+   "bpm": 110,
+   "groove": "Human",
+   "grooveAmount": 0.6,
+   "accent": [
+    0.3,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "rockkit_kick_med",
+    "rockkit_snare_med",
+    "rockkit_handclap",
+    "rockkit_hatpedal_hardest",
+    "rockkit_hatopen_med",
+    "sonicpi_elec_blup",
+    "rockkit_tom1_med",
+    "rockkit_crash_med"
+   ],
+   "lanes": [
+    {
+     "A": "X.....X.X.......",
+     "B": "X.....X.X.....x."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X.XX"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.x.x.x.x.x.x.x.",
+     "B": "x.x.x.x.x.x....."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "............xxxx"
+    },
+    {
+     "A": "X...............",
+     "B": "X..............."
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Breakneck",
+   "bpm": 174,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0,
+    0.2,
+    0,
+    0
+   ],
+   "kit": [
+    "sonicpi_bd_zome",
+    "rockkit_snare_med",
+    "sonicpi_perc_snap",
+    "rockkit_hatpedal_med",
+    "rockkit_hatopen_hardest",
+    "rockkit_sidestick_med",
+    "rockkit_sidestick_hardest",
+    "rockkit_splash_hardest"
+   ],
+   "lanes": [
+    {
+     "A": "X.........X.....",
+     "B": "X.........X..x.."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X..g.g..X..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.x.x.x.x.x.x.x.",
+     "B": "x.x.x.x.x.x.xx.x"
+    },
+    {
+     "A": "................",
+     "B": ".............o.."
+    },
+    {
+     "A": "......g.........",
+     "B": "......g....g...."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "X...............",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Liquid Steps",
+   "bpm": 172,
+   "groove": "Swing 16",
+   "grooveAmount": 0.2,
+   "accent": [
+    0,
+    0,
+    0,
+    0.2
+   ],
+   "kit": [
+    "lmms_kick02",
+    "lmms_snare_harsh01",
+    "lmms_clap02",
+    "lmms_hihat_closed05",
+    "lmms_hihat_opened03",
+    "lmms_sidestick01",
+    "sonicpi_drum_cowbell",
+    "lmms_zap01"
+   ],
+   "lanes": [
+    {
+     "A": "X.........X.....",
+     "B": "X.........X....."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..g"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.xgx.x.x.xgx.x.",
+     "B": "x.xgx.x.x.xgx.xx"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "..o.......o..o..",
+     "B": "..o...o...o..o.."
+    },
+    {
+     "A": "................",
+     "B": "...........g...."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Garage Skip",
+   "bpm": 132,
+   "groove": "Swing 16",
+   "grooveAmount": 0.6,
+   "accent": [
+    0,
+    0,
+    0,
+    0.2
+   ],
+   "kit": [
+    "lmms_kick_hiphop01",
+    "sonicpi_sn_generic",
+    "lmms_clap01",
+    "sonicpi_hat_len",
+    "lmms_hihat_opened03",
+    "sonicpi_perc_bell2",
+    "lmms_tom01",
+    "sonicpi_ride_tri"
+   ],
+   "lanes": [
+    {
+     "A": "X.....x...x.....",
+     "B": "X.....x.....x..."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..."
+    },
+    {
+     "A": "....x.......x...",
+     "B": "....x.......x..x"
+    },
+    {
+     "A": "x.xxx.x.x.xxx.x.",
+     "B": "x.xxx.x.x.xxx.xx"
+    },
+    {
+     "A": "..o.......o.....",
+     "B": "..o.......o....."
+    },
+    {
+     "A": "...g...g....g...",
+     "B": "...g...g....g..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Electro Funk",
+   "bpm": 118,
+   "groove": "Swing 16",
+   "grooveAmount": 0.3,
+   "accent": [
+    0,
+    0,
+    0.2,
+    0
+   ],
+   "kit": [
+    "808emu_emu_kick_long",
+    "aae3_snare_syn07",
+    "808emu_emu_clap",
+    "808emu_emu_hat_closed",
+    "aae3_openhat_syn08",
+    "808emu_emu_cowbell",
+    "aae3_tom_syn03",
+    "808emu_emu_cymbal"
+   ],
+   "lanes": [
+    {
+     "A": "X......X..X.....",
+     "B": "X......X..X..X.."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..X"
+    },
+    {
+     "A": "xxxxxxxxxxxxxxxx",
+     "B": "xxxxxxxxxxxxxxxx"
+    },
+    {
+     "A": "................",
+     "B": "..............x."
+    },
+    {
+     "A": "...x..x....x....",
+     "B": "...x..x....x..x."
+    },
+    {
+     "A": "..........x.....",
+     "B": "..x.......x....."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {
+    "s4_velsens": 60
+   }
+  },
+  {
+   "name": "Techno Tunnel",
+   "bpm": 130,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0.3,
+    0,
+    0,
+    0.4
+   ],
+   "kit": [
+    "aae3_kick_syn20",
+    "aae3_snare_syn02",
+    "aae3_clap_syn01",
+    "aae3_hat_syn02",
+    "aae3_openhat_syn11",
+    "aae3_perc_syn03",
+    "aae3_perc_syn04",
+    "aae3_fx_syn07"
+   ],
+   "lanes": [
+    {
+     "A": "X...X...X...X...",
+     "B": "X...X...X...X..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "....x.......x..."
+    },
+    {
+     "A": "x.x.x.x.x.x.x.x.",
+     "B": "xxxxxxxxxxxxxxxx"
+    },
+    {
+     "A": "..x...x...x...x.",
+     "B": "..x...x...x...x."
+    },
+    {
+     "A": "..g..g..g..g..g.",
+     "B": "..g..g..g..g..g."
+    },
+    {
+     "A": "....o.......o...",
+     "B": ".......o.......o"
+    },
+    {
+     "A": "................",
+     "B": "X..............."
+    }
+   ],
+   "params": {
+    "fxa_type": 3,
+    "s6_senda": 40,
+    "s7_senda": 30
+   }
+  },
+  {
+   "name": "Warehouse Pulse",
+   "bpm": 128,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0,
+    0,
+    0,
+    0.5
+   ],
+   "kit": [
+    "lmms_bassdrum03",
+    "lmms_nasty_snare01",
+    "lmms_clap03",
+    "lmms_hihat_foot_pedal01",
+    "lmms_hihat_opened02",
+    "lmms_shaker03",
+    "lmms_nasty_rim01",
+    "lmms_ride01"
+   ],
+   "lanes": [
+    {
+     "A": "X...X...X...X...",
+     "B": "X...X...X...X.x."
+    },
+    {
+     "A": "....g.......g...",
+     "B": "....g.......g..."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..."
+    },
+    {
+     "A": "g.x.g.x.g.x.g.x.",
+     "B": "g.x.g.x.g.x.gxx."
+    },
+    {
+     "A": "..x...x...x...x.",
+     "B": "..x...x...x...x."
+    },
+    {
+     "A": "x..x..x..x..x...",
+     "B": "x..x..x..x..x..x"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {
+    "crunch": 25,
+    "crunch_type": 2
+   }
+  },
+  {
+   "name": "Minimal Click",
+   "bpm": 125,
+   "groove": "Swing 16",
+   "grooveAmount": 0.35,
+   "accent": [
+    0,
+    0.3,
+    0,
+    0
+   ],
+   "kit": [
+    "aae3_kick_syn15",
+    "aae3_snare_syn17",
+    "aae3_clap_syn11",
+    "aae3_hat_syn11",
+    "aae3_openhat_syn01",
+    "aae3_perc_syn02",
+    "aae3_perc_syn06",
+    "aae3_fx_syn10"
+   ],
+   "lanes": [
+    {
+     "A": "X...X...X...X...",
+     "B": "X...X...X...X..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "....o.......o...",
+     "B": "....o.......o..o"
+    },
+    {
+     "A": "..g...g...g...g.",
+     "B": "..g...g...g.g.g."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "g..g..g..g..g...",
+     "B": "g..g..g..g..g.g."
+    },
+    {
+     "A": "...........o....",
+     "B": "...o.......o...."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Disco Glide",
+   "bpm": 116,
+   "groove": "Human",
+   "grooveAmount": 0.5,
+   "accent": [
+    0.2,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "rockkit_kick_med",
+    "rockkit_snarerimshot_med",
+    "rockkit_handclap",
+    "rockkit_hatpedal_hardest",
+    "rockkit_hatopen_hardest",
+    "rockkit_cowbell_med",
+    "rockkit_bell_med",
+    "sonicpi_ride_via"
+   ],
+   "lanes": [
+    {
+     "A": "X...X...X...X...",
+     "B": "X...X...X...X..."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.o.x.o.x.o.x.o.",
+     "B": "x.o.x.o.x.o.x.o."
+    },
+    {
+     "A": "..x...x...x...x.",
+     "B": "..x...x...x...x."
+    },
+    {
+     "A": "x.x.x.x.x.x.x.x.",
+     "B": "x.x.x.x.x.x.x.x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "X..............."
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Afro Roll",
+   "bpm": 108,
+   "groove": "Swing 16",
+   "grooveAmount": 0.4,
+   "accent": [
+    0,
+    0.4,
+    0.2,
+    0
+   ],
+   "kit": [
+    "lmms_kick_soft01",
+    "lmms_nasty_snare01",
+    "sonicpi_perc_snap",
+    "sonicpi_hat_yosh",
+    "sonicpi_drum_cymbal_open",
+    "sonicpi_elec_ping",
+    "sonicpi_drum_tom_hi_hard",
+    "sonicpi_glitch_perc3"
+   ],
+   "lanes": [
+    {
+     "A": "X..x....X..x....",
+     "B": "X..x....X..x..x."
+    },
+    {
+     "A": "......X.......X.",
+     "B": "......X....g..X."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.xxx.xxx.xxx.xx",
+     "B": "x.xxx.xxx.xxx.xx"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "..o..o.o..o..o.o",
+     "B": "..o..o.o..o..o.o"
+    },
+    {
+     "A": "o.....o...o.....",
+     "B": "o.....o...o...o."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Reggaeton Bounce",
+   "bpm": 96,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "lmms_kick_long01",
+    "lmms_snare02",
+    "sonicpi_perc_snap",
+    "lmms_hihat_closed05",
+    "aae3_openhat_syn09",
+    "aae3_perc_syn04",
+    "lmms_tom02",
+    "lmms_crash01"
+   ],
+   "lanes": [
+    {
+     "A": "X...X...X...X...",
+     "B": "X...X...X...X..."
+    },
+    {
+     "A": "...X..X....X..X.",
+     "B": "...X..X....X..X."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.x.x.x.x.x.x.x.",
+     "B": "x.x.x.x.x.x.x.x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "...o..o....o..o.",
+     "B": "...o..o....o..o."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Half Time Heavy",
+   "bpm": 150,
+   "groove": "Half Swing",
+   "grooveAmount": 0.3,
+   "accent": [
+    0.3,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "rockkit_kick_hardest",
+    "rockkit_snare_med",
+    "sonicpi_perc_snap",
+    "rockkit_hatpedal_med",
+    "rockkit_hatopen_med",
+    "rockkit_bell_med",
+    "sonicpi_drum_tom_hi_soft",
+    "rockkit_splash_med"
+   ],
+   "lanes": [
+    {
+     "A": "X.....X...X.....",
+     "B": "X.....X.....X.x."
+    },
+    {
+     "A": "........X.......",
+     "B": "........X......."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x...x...x...x...",
+     "B": "x.x.x.x.x.x.x.x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "............xxxx"
+    },
+    {
+     "A": "X...............",
+     "B": "X..............."
+    }
+   ],
+   "params": {
+    "fxa_type": 4,
+    "s2_senda": 35
+   }
+  },
+  {
+   "name": "Lo-Fi Haze",
+   "bpm": 78,
+   "groove": "Lazy",
+   "grooveAmount": 0.8,
+   "accent": [
+    0,
+    0,
+    0,
+    -0.2
+   ],
+   "kit": [
+    "sonicpi_bd_ada",
+    "sonicpi_drum_snare_soft",
+    "lmms_clap01",
+    "lmms_hihat_foot_pedal01",
+    "sonicpi_drum_cymbal_open",
+    "sonicpi_drum_cowbell",
+    "sonicpi_elec_blup",
+    "sonicpi_glitch_perc5"
+   ],
+   "lanes": [
+    {
+     "A": "X......x..X.....",
+     "B": "X......x..X....."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.x.x.x.x.x.x.x.",
+     "B": "x.x.x.x.x.x.x.x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "..........g.....",
+     "B": "..g.......g....."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {
+    "crunch": 30,
+    "crunch_type": 5,
+    "lp": 6500,
+    "s2_senda": 25
+   }
+  },
+  {
+   "name": "Jersey Club",
+   "bpm": 140,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "aae3_kick_syn12",
+    "808emu_emu_snare_1",
+    "808emu_emu_clap",
+    "808emu_emu_hat_closed",
+    "808emu_emu_hat_open",
+    "808emu_emu_cowbell",
+    "808emu_emu_shaker",
+    "aae3_fx_syn10"
+   ],
+   "lanes": [
+    {
+     "A": "X..X..X...X.X.X.",
+     "B": "X..X..X...X.X.X."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X..X....X..."
+    },
+    {
+     "A": "x.x.x.x.x.x.x.x.",
+     "B": "x.x.x.x.x.x.x.x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "..x.......x.....",
+     "B": "..x...x...x....."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Footwork Pocket",
+   "bpm": 160,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0,
+    0,
+    0,
+    0.2
+   ],
+   "kit": [
+    "808emu_emu_kick_short",
+    "aae3_snare_syn21",
+    "808emu_emu_clap",
+    "808emu_emu_hat_closed",
+    "808emu_emu_hat_open",
+    "808emu_emu_clave",
+    "808emu_emu_tom_mid",
+    "aae3_fx_syn05"
+   ],
+   "lanes": [
+    {
+     "A": "X..X..X..X..X...",
+     "B": "X..X..X..X..X.X."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "....x.......x...",
+     "B": "....x.......x..."
+    },
+    {
+     "A": "x.x.x.x.x.x.x.x.",
+     "B": "x.xxx.x.x.xxx.x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "..o..o..o..o..o.",
+     "B": "..o..o..o..o..o."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Dub Weight",
+   "bpm": 76,
+   "groove": "Swing 16",
+   "grooveAmount": 0.4,
+   "accent": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "sonicpi_bd_gas",
+    "sonicpi_sn_generic",
+    "sonicpi_perc_snap2",
+    "lmms_hihat_closed04",
+    "sonicpi_drum_cymbal_open",
+    "sonicpi_tbd_perc_tap_1",
+    "sonicpi_tabla_tas1",
+    "sonicpi_vinyl_scratch"
+   ],
+   "lanes": [
+    {
+     "A": "X.......X.......",
+     "B": "X.......X......."
+    },
+    {
+     "A": "........X.......",
+     "B": "........X......."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "..x...x...x...x.",
+     "B": "..x...x...x...xx"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "....g.......g...",
+     "B": "....g..g....g..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {
+    "fxb_type": 13,
+    "s2_sendb": 45,
+    "s6_sendb": 40,
+    "fxb_len": 65
+   }
+  },
+  {
+   "name": "Synthwave Drive",
+   "bpm": 100,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0.3,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "aae3_kick_syn22",
+    "aae3_snare_syn02",
+    "aae3_clap_syn12",
+    "aae3_hat_syn01",
+    "aae3_openhat_syn04",
+    "aae3_perc_syn13",
+    "aae3_tom_syn13",
+    "aae3_cymbal_syn07"
+   ],
+   "lanes": [
+    {
+     "A": "X...X...X...X...",
+     "B": "X...X...X...X..."
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.x.x.x.x.x.x.x.",
+     "B": "x.x.x.x.x.x.x.x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "............xxxx"
+    },
+    {
+     "A": "X...............",
+     "B": "X..............."
+    }
+   ],
+   "params": {
+    "fxa_type": 6,
+    "s2_senda": 50,
+    "fxa_level": 60
+   }
+  },
+  {
+   "name": "UK Funky",
+   "bpm": 128,
+   "groove": "Swing 16",
+   "grooveAmount": 0.45,
+   "accent": [
+    0,
+    0.2,
+    0,
+    0
+   ],
+   "kit": [
+    "sonicpi_drum_heavy_kick",
+    "sonicpi_sn_dub",
+    "lmms_clap03",
+    "sonicpi_hat_gnu",
+    "sonicpi_drum_cymbal_open",
+    "sonicpi_elec_tick",
+    "sonicpi_drum_tom_lo_soft",
+    "sonicpi_glitch_perc5"
+   ],
+   "lanes": [
+    {
+     "A": "X...X...X...X...",
+     "B": "X...X...X...X..."
+    },
+    {
+     "A": "......x.......x.",
+     "B": "......x....x..x."
+    },
+    {
+     "A": "....x.......x...",
+     "B": "....x.......x..."
+    },
+    {
+     "A": "x.xxx.xxx.xxx.xx",
+     "B": "x.xxx.xxx.xxx.xx"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "...o.o.....o.o..",
+     "B": "...o.o.....o.o.o"
+    },
+    {
+     "A": "o.......o.......",
+     "B": "o.....o.o......."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  },
+  {
+   "name": "Bossa Brush",
+   "bpm": 92,
+   "groove": "Human",
+   "grooveAmount": 0.7,
+   "accent": [
+    0,
+    0,
+    0.3,
+    0
+   ],
+   "kit": [
+    "rockkit_kick_med",
+    "sonicpi_elec_filt_snare",
+    "rockkit_handclap",
+    "sonicpi_hat_psych",
+    "rockkit_hatopen_hardest",
+    "rockkit_bell_med",
+    "rockkit_sidestick_hardest",
+    "rockkit_splash_hardest"
+   ],
+   "lanes": [
+    {
+     "A": "X..x....X..x....",
+     "B": "X..x....X..x...."
+    },
+    {
+     "A": "..g..g..g..g..g.",
+     "B": "..g..g..g..g..g."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "o.x.o.x.o.x.o.x.",
+     "B": "o.x.o.x.o.x.o.x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x..x..x...x..x..",
+     "B": "..x..x..x..x..x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {
+    "s2_tone": -40
+   }
+  },
+  {
+   "name": "Glitch Garden",
+   "bpm": 105,
+   "groove": "Wonky",
+   "grooveAmount": 0.6,
+   "accent": [
+    0.4,
+    -0.3,
+    0.5,
+    0.2
+   ],
+   "kit": [
+    "aae3_kick_syn14",
+    "aae3_snare_syn15",
+    "aae3_clap_syn11",
+    "aae3_hat_syn05",
+    "aae3_openhat_syn03",
+    "aae3_perc_syn16",
+    "aae3_tom_syn06",
+    "aae3_fx_syn08"
+   ],
+   "lanes": [
+    {
+     "A": "X..x.x....X..x..",
+     "B": "X....x..X.x..x.."
+    },
+    {
+     "A": "....X..g....X.3.",
+     "B": "....X.......4..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.xgx.x3x.xgx.xg",
+     "B": "x4xgx.x.x.xgx3xg"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "g.og..o.g.o..og.",
+     "B": "g.o..g.o.og..o.g"
+    },
+    {
+     "A": "..x.......x.x...",
+     "B": "......x.x.....x."
+    },
+    {
+     "A": "...........o....",
+     "B": "...o......o....."
+    }
+   ],
+   "params": {
+    "s8_pitch": 5,
+    "s6_pitch": -3
+   }
+  },
+  {
+   "name": "Stomp Clap",
+   "bpm": 100,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "rockkit_kick_med",
+    "rockkit_snare_hardest",
+    "rockkit_handclap",
+    "sonicpi_hat_psych",
+    "rockkit_hatopen_hardest",
+    "rockkit_cowbell_hardest",
+    "sonicpi_tabla_ke1",
+    "rockkit_splash_hardest"
+   ],
+   "lanes": [
+    {
+     "A": "X.......X.......",
+     "B": "X.......X.....x."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "....X.......X...",
+     "B": "....X.......X..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "x.......x.......",
+     "B": "x.......x...x..."
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {
+    "fxa_type": 1,
+    "s3_senda": 40
+   }
+  },
+  {
+   "name": "Empty Canvas",
+   "bpm": 120,
+   "groove": "Straight",
+   "grooveAmount": 0.0,
+   "accent": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "kit": [
+    "lmms_bassdrum01",
+    "sonicpi_sn_dub",
+    "sonicpi_perc_snap",
+    "sonicpi_hat_cab",
+    "lmms_hihat_opened03",
+    "lmms_shaker01",
+    "sonicpi_elec_bong",
+    "sonicpi_ride_tri"
+   ],
+   "lanes": [
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    },
+    {
+     "A": "................",
+     "B": "................"
+    }
+   ],
+   "params": {}
+  }
+ ]
+}
